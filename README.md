@@ -1,4 +1,3 @@
-<img width="1366" height="768" alt="Captura de Tela (10)" src="https://github.com/user-attachments/assets/a3b9fd06-bece-4795-9593-ecbd800ee8fc" />
 # Trabalho Prático - Semana 7
 
 Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a criação de variáveis, emprego de tipos básicos (string, number, boolean), operadores, além de fluxos de controle condicionais e estruturas de repetição (for e while).
